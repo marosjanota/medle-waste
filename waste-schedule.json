@@ -1,0 +1,872 @@
+[
+  {
+    "date": "2025-01-01",
+    "type": "sorted",
+    "streams": [
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-06",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-08",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-13",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-15",
+    "type": "sorted",
+    "streams": [
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-20",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-22",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-27",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-01-29",
+    "type": "sorted",
+    "streams": [
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-03",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-05",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-10",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-12",
+    "type": "sorted",
+    "streams": [
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-17",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-19",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-24",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-02-26",
+    "type": "sorted",
+    "streams": [
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-03",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-05",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-10",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-12",
+    "type": "sorted",
+    "streams": [
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-17",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-19",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-24",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-26",
+    "type": "sorted",
+    "streams": [
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-03-31",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-02",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-07",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-09",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-14",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-16",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-21",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-23",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-28",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-04-30",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-05",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-07",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-12",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-14",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-19",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-21",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-26",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-05-28",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-02",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-04",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-09",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-11",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-16",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-18",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-23",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-25",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-06-30",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-02",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-07",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-09",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-14",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-16",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-21",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-23",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-28",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-07-30",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-04",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-06",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-11",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-13",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-18",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-20",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-25",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-08-27",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-01",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-03",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-08",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-10",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-15",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-17",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-22",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-24",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-09-29",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-01",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-06",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-08",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-13",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-15",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "plastics"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-20",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-22",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-27",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-10-29",
+    "type": "sorted",
+    "streams": [
+      "bio",
+      "paper"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-11-03",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-11-05",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-11-10",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-11-17",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-11-19",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-11-24",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-01",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-03",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-08",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-15",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-17",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-22",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-29",
+    "type": "mixed",
+    "zones": [
+      "Medlešice"
+    ]
+  },
+  {
+    "date": "2025-12-31",
+    "type": "sorted",
+    "streams": [
+      "bio"
+    ],
+    "zones": [
+      "Medlešice"
+    ]
+  }
+]

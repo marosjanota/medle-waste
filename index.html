@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Svoz odpadu Medlešice</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="container mx-auto px-4 py-8 max-w-md">
+        <!-- Header -->
+        <div class="text-center mb-8">
+            <h1 class="text-3xl font-bold text-gray-800 mb-2">
+                <i class="fas fa-trash-alt text-green-600 mr-3"></i>
+                Svoz odpadu
+            </h1>
+            <p class="text-gray-600">Medlešice</p>
+        </div>
+
+        <!-- Current Week Card -->
+        <div class="bg-white rounded-lg shadow-lg p-6 mb-6">
+            <div class="text-center mb-4">
+                <h2 class="text-xl font-semibold text-gray-800 mb-2">Tento týden</h2>
+                <div class="text-sm text-gray-500" id="current-week">Týden #<span id="week-number">--</span></div>
+                <div class="text-sm text-gray-500" id="current-date">--</div>
+            </div>
+
+            <div id="current-collections" class="space-y-3">
+                <!-- Collections will be populated by JavaScript -->
+            </div>
+
+            <div id="no-collections" class="hidden text-center py-4">
+                <i class="fas fa-calendar-check text-gray-400 text-3xl mb-2"></i>
+                <p class="text-gray-500">Tento týden se nesvážejí žádné odpady</p>
+            </div>
+        </div>
+
+        <!-- Next Collections Card -->
+        <div class="bg-white rounded-lg shadow-lg p-6">
+            <h3 class="text-lg font-semibold text-gray-800 mb-4 text-center">Příští svozy</h3>
+            <div id="next-collections" class="space-y-2">
+                <!-- Next collections will be populated by JavaScript -->
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="text-center mt-8 text-gray-500 text-sm">
+            <p>Aktualizováno: <span id="last-updated">--</span></p>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
